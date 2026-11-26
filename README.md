@@ -1,0 +1,27 @@
+# cneap
+
+Landing page de la refonte de [cneap.fr](https://cneap.fr), d'après la maquette Figma « CNEAP » (V3 éditoriale), par Oswald Solutions.
+
+Site statique en HTML / CSS / JS natif, sans dépendance ni étape de build.
+
+## Lancer en local
+
+```bash
+python3 -m http.server 8000
+# puis http://localhost:8000
+```
+
+Le site peut aussi être publié tel quel sur GitHub Pages, Netlify ou Vercel.
+
+## Contenu
+
+- `index.html` : la page (en-tête, slider, le réseau, parcours, zooms filières, étapes, actualités, FAQ, CTA, footer)
+- `assets/css/style.css` : styles (bleu `#004690`, typographies Plus Jakarta Sans et DM Sans via Google Fonts)
+- `assets/js/main.js` : menu burger plein écran avec sous-menus illustrés, slider, filtres d'actualités, animations au scroll
+- `assets/img/` : logo vectorisé (couleur et blanc) et photos en WebP
+
+## À savoir
+
+- Les photos sont des visuels générés par IA pour la maquette : à remplacer par de vraies photos des établissements avant la mise en ligne.
+- Les liens internes pointent vers `#` en attendant l'arborescence définitive.
+- Les textes des zooms filières, des rubriques du menu et de la FAQ sont à valider par le CNEAP.
