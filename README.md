@@ -22,6 +22,7 @@ Le site peut aussi être publié tel quel sur GitHub Pages, Netlify ou Vercel.
 
 ## À savoir
 
+- Animations : titres qui apparaissent mot à mot, révélation des images en rideau, boutons à remplissage et texte qui roule, curseur « Voir » sur les photos. Toutes désactivées si le visiteur a demandé à réduire les animations.
 - Les photos sont des visuels générés par IA pour la maquette : à remplacer par de vraies photos des établissements avant la mise en ligne.
 - Les liens internes pointent vers `#` en attendant l'arborescence définitive.
 - Les textes des zooms filières, des rubriques du menu et de la FAQ sont à valider par le CNEAP.

@@ -4,6 +4,28 @@
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /* ---------- Découpage du texte en mots ---------- */
+  const split = (el) => {
+    const lines = el.innerHTML.split(/<br\s*\/?>/i);
+    const label = lines.map(l => { const d = document.createElement('div'); d.innerHTML = l; return d.textContent.trim(); }).join(' ');
+    let i = 0;
+    el.innerHTML = lines.map(line => {
+      const tmp = document.createElement('div'); tmp.innerHTML = line;
+      return tmp.textContent.trim().split(/\s+/).filter(Boolean)
+        .map(w => `<span class="w"><span class="wi" style="--i:${i++}">${w}</span></span>`).join(' ');
+    }).join('<br>');
+    el.setAttribute('aria-label', label);
+    $$('.w', el).forEach(w => w.setAttribute('aria-hidden', 'true'));
+  };
+  $$('[data-split]').forEach(split);
+
+  /* ---------- Texte qui roule dans les boutons ---------- */
+  $$('.btn, .pills a, .tabs button').forEach(el => {
+    if (el.querySelector('svg')) return;
+    const t = el.textContent.trim();
+    el.innerHTML = `<span class="roll"><span>${t}</span><span aria-hidden="true">${t}</span></span>`;
+  });
+
   /* ---------- Menu plein écran + sous-menus ---------- */
   const menu = $('#menu');
   const openers = $$('[data-menu-open]');
@@ -66,7 +88,8 @@
     slides.forEach((s, i) => s.classList.toggle('is-active', i === idx));
     bars.forEach((b, i) => { b.classList.remove('is-on'); b.classList.toggle('is-done', i < idx); });
     void bars[idx]?.offsetWidth; bars[idx]?.classList.add('is-on');
-    title.innerHTML = slides[idx].dataset.title;
+    title.classList.remove('is-in'); title.innerHTML = slides[idx].dataset.title; split(title);
+    requestAnimationFrame(() => requestAnimationFrame(() => title.classList.add('is-in')));
     count.textContent = `${String(idx + 1).padStart(2, '0')} / ${String(slides.length).padStart(2, '0')}`;
     clearTimeout(timer);
     if (!reduce) timer = setTimeout(() => go(idx + 1), 6000);
@@ -96,7 +119,22 @@
     if (en.target.dataset.countTo) countUp(en.target);
     io.unobserve(en.target);
   }), { threshold: .15 });
-  $$('.reveal, [data-count-to]').forEach(el => io.observe(el));
+  $$('.reveal, [data-count-to], [data-split]').forEach(el => { if (!el.closest('.slider')) io.observe(el); });
+
+  /* ---------- Curseur « Voir » ---------- */
+  if (matchMedia('(hover:hover) and (pointer:fine)').matches && !reduce) {
+    const cur = document.createElement('div'); cur.className = 'cursor'; cur.setAttribute('aria-hidden', 'true'); document.body.appendChild(cur);
+    let mx = -200, my = -200;
+    addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; cur.style.setProperty('--x', mx + 'px'); cur.style.setProperty('--y', my + 'px'); }, { passive: true });
+    addEventListener('scroll', () => { // le contenu bouge sous la souris
+      const t = document.elementFromPoint(mx, my)?.closest('[data-cursor]');
+      if (t) { cur.textContent = t.dataset.cursor; cur.classList.add('is-on'); } else cur.classList.remove('is-on');
+    }, { passive: true });
+    $$('[data-cursor]').forEach(el => {
+      el.addEventListener('mouseenter', () => { cur.textContent = el.dataset.cursor; cur.classList.add('is-on'); });
+      el.addEventListener('mouseleave', () => cur.classList.remove('is-on'));
+    });
+  }
 
   /* ---------- Recherche (ouvre le panneau établissements) ---------- */
   $('[data-search-open]')?.addEventListener('click', () => { openMenu('etablissements'); setTimeout(() => $('.panel-search input').focus(), 400); });
