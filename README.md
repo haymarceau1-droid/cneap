@@ -26,3 +26,13 @@ Le site peut aussi être publié tel quel sur GitHub Pages, Netlify ou Vercel.
 - Les photos sont des visuels générés par IA pour la maquette : à remplacer par de vraies photos des établissements avant la mise en ligne.
 - Les liens internes pointent vers `#` en attendant l'arborescence définitive.
 - Les textes des zooms filières, des rubriques du menu et de la FAQ sont à valider par le CNEAP.
+
+## Désindexation (version de travail)
+
+Le site est volontairement bloqué pour les moteurs de recherche, afin de ne pas concurrencer cneap.fr :
+
+- balise `<meta name="robots" content="noindex, nofollow…">` dans `index.html` ;
+- `robots.txt` qui interdit tout le site ;
+- en-tête `X-Robots-Tag: noindex` via `vercel.json` (Vercel) et `_headers` (Netlify).
+
+**À la mise en ligne définitive**, retirer ces trois éléments.
