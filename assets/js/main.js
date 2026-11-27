@@ -98,11 +98,55 @@
   $('[data-prev]')?.addEventListener('click', () => go(idx - 1));
   if (slides.length) go(0);
 
-  /* ---------- Filtres actualités ---------- */
-  $$('.tabs button').forEach(t => t.addEventListener('click', () => {
-    $$('.tabs button').forEach(x => x.classList.toggle('is-on', x === t));
-    $$('.post').forEach(p => p.classList.toggle('is-hidden', t.dataset.filter !== 'all' && p.dataset.cat !== t.dataset.filter));
-  }));
+  /* ---------- Filtres (onglets) : .tabs[data-for] ou grille d'actualités ---------- */
+  const applyFilter = (tabs, key) => {
+    const scope = $(tabs.dataset.for || '.news__grid');
+    if (!scope) return;
+    $$('button', tabs).forEach(x => x.classList.toggle('is-on', x.dataset.filter === key));
+    $$('[data-cat]', scope).forEach(p => {
+      const ok = key === 'all' || p.dataset.cat.split(' ').includes(key);
+      p.classList.toggle('is-hidden', !ok);
+    });
+    const empty = scope.parentElement.querySelector('[data-empty]');
+    if (empty) empty.hidden = $$('[data-cat]', scope).some(p => !p.classList.contains('is-hidden'));
+  };
+  $$('.tabs').forEach(tabs => {
+    $$('button', tabs).forEach(t => t.addEventListener('click', () => applyFilter(tabs, t.dataset.filter)));
+    const q = new URLSearchParams(location.search).get(tabs.dataset.param || '');
+    if (q && $(`button[data-filter="${q}"]`, tabs)) applyFilter(tabs, q);
+  });
+
+  /* ---------- Établissements : recherche + régions (données de démonstration) ---------- */
+  const finder = $('[data-finder]');
+  if (finder) {
+    const input = $('input', finder), cards = $$('[data-region]', finder), count = $('[data-result-count]', finder);
+    const chips = $$('[data-region-chip]', finder);
+    const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    let region = new URLSearchParams(location.search).get('region') || 'all';
+    const render = () => {
+      const q = norm(input.value.trim());
+      let n = 0;
+      cards.forEach(c => {
+        const ok = (region === 'all' || c.dataset.region === region) && (!q || norm(c.textContent).includes(q));
+        c.hidden = !ok; if (ok) n++;
+      });
+      chips.forEach(c => c.classList.toggle('is-on', c.dataset.regionChip === region));
+      count.textContent = n + (n > 1 ? ' établissements' : ' établissement');
+      $('[data-empty]', finder).hidden = n > 0;
+    };
+    chips.forEach(c => c.addEventListener('click', () => { region = c.dataset.regionChip; render(); }));
+    input.addEventListener('input', render);
+    $('form', finder).addEventListener('submit', e => { e.preventDefault(); render(); });
+    render();
+  }
+
+  /* ---------- Formulaire de contact (maquette : pas d'envoi) ---------- */
+  const form = $('[data-contact-form]');
+  if (form) form.addEventListener('submit', e => {
+    e.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    form.hidden = true; $('[data-thanks]').hidden = false;
+  });
 
   /* ---------- Révélations + compteurs ---------- */
   const fmt = (n) => n.toLocaleString('fr-FR').replace(/ | /g, ' ');

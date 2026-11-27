@@ -36,3 +36,19 @@ Le site est volontairement bloqué pour les moteurs de recherche, afin de ne pas
 - en-tête `X-Robots-Tag: noindex` via `vercel.json` (Vercel) et `_headers` (Netlify).
 
 **À la mise en ligne définitive**, retirer ces trois éléments.
+
+## Pages et génération
+
+Le site compte 31 pages statiques (accueil, métiers + 12 filières, établissements, qui sommes-nous, emploi,
+certificateur, actualités + 6 articles, publications, contact, mentions légales, accessibilité, cookies, 404).
+
+Les fichiers `*.html` sont **générés** par `python3 build.py` à partir de :
+- `build.py` : contenus (filières, articles, offres, publications…) et gabarits de pages ;
+- `src/partials/` : en-tête, menu plein écran, pied de page communs ;
+- `src/pages/index.html` : contenu de l'accueil.
+
+Pour modifier le menu ou le footer, éditer `src/partials/` puis relancer `python3 build.py`.
+Styles des pages intérieures : `assets/css/pages.css`.
+
+Données de démonstration à remplacer : établissements (liste fictive), offres d'emploi, publications (pas de PDF),
+textes des filières/articles/repères, textes légaux, formulaire de contact (aucun envoi).
