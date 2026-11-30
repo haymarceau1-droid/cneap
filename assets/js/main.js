@@ -159,11 +159,21 @@
   };
   const io = new IntersectionObserver((entries) => entries.forEach(en => {
     if (!en.isIntersecting) return;
-    en.target.classList.add('is-in');
-    if (en.target.dataset.countTo) countUp(en.target);
+    // le rideau (clip-path) rend l'élément « invisible » pour l'observateur : on observe son parent
+    (en.target._reveals || [en.target]).forEach(el => {
+      el.classList.add('is-in');
+      if (el.dataset.countTo) countUp(el);
+    });
     io.unobserve(en.target);
   }), { threshold: .15 });
-  $$('.reveal, [data-count-to], [data-split]').forEach(el => { if (!el.closest('.slider')) io.observe(el); });
+  $$('.reveal, [data-count-to], [data-split]').forEach(el => {
+    if (el.closest('.slider')) return;
+    if (el.matches('.zoom__img')) {
+      const host = el.parentElement;
+      (host._reveals = host._reveals || []).push(el);
+      io.observe(host);
+    } else io.observe(el);
+  });
 
   /* ---------- Curseur « Voir » ---------- */
   if (matchMedia('(hover:hover) and (pointer:fine)').matches && !reduce) {
