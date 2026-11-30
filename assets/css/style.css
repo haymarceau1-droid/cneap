@@ -446,3 +446,11 @@ body.menu-open{overflow:hidden}
   .menu__panels{display:none}
   .menu__list.has-active>li>a:not(.is-active){opacity:.6}
 }
+
+/* En-tête fixe : dégradé blanc + flou qui s'estompe vers le bas */
+.topbar{position:sticky;top:0;z-index:60;isolation:isolate;padding-bottom:18px}
+.topbar::before{content:"";position:absolute;z-index:-1;top:0;bottom:-26px;left:50%;width:100vw;transform:translateX(-50%);pointer-events:none;
+  background:linear-gradient(180deg,#fff 0,rgba(255,255,255,.92) 45%,rgba(255,255,255,0));
+  -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+  -webkit-mask-image:linear-gradient(180deg,#000 55%,transparent);mask-image:linear-gradient(180deg,#000 55%,transparent)}
+.topbar__side,.topbar__actions a,.topbar__actions button{position:relative}
