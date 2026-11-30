@@ -1,0 +1,1269 @@
+[
+{
+"r": "aura",
+"n": "Eugénie Joubert",
+"t": "Yssingeaux",
+"lat": 45.1389,
+"lon": 4.131
+},
+{
+"r": "aura",
+"n": "Massabielle",
+"t": "Le Vernet-Chaméane",
+"lat": 45.56,
+"lon": 3.31
+},
+{
+"r": "aura",
+"n": "Les 3 Vallées",
+"t": "Thonon-les-Bains",
+"lat": 46.3701,
+"lon": 6.483
+},
+{
+"r": "aura",
+"n": "Saint Exupéry",
+"t": "Saint-Siméon-de-Bressieux",
+"lat": 45.3266,
+"lon": 5.2619
+},
+{
+"r": "aura",
+"n": "Drôme Provençale",
+"t": "Saint-Paul-Trois-Châteaux",
+"lat": 44.3484,
+"lon": 4.7576
+},
+{
+"r": "aura",
+"n": "Étienne Gautier – Ressins",
+"t": "Nandax",
+"lat": 46.0994,
+"lon": 4.1693
+},
+{
+"r": "aura",
+"n": "Vallon Bonnevaux",
+"t": "Saint-Jean-de-Bournay",
+"lat": 45.4997,
+"lon": 5.1493
+},
+{
+"r": "aura",
+"n": "Claude Mercier",
+"t": "Le Mayet-de-Montagne",
+"lat": 46.0603,
+"lon": 3.656
+},
+{
+"r": "aura",
+"n": "Institut Sandar",
+"t": "Limonest",
+"lat": 45.8309,
+"lon": 4.771
+},
+{
+"r": "aura",
+"n": "Pressin Don Bosco",
+"t": "Saint-Genis-Laval",
+"lat": 45.6939,
+"lon": 4.7893
+},
+{
+"r": "aura",
+"n": "LETP Bellevue",
+"t": "Saint-Marcellin",
+"lat": 45.1525,
+"lon": 5.3167
+},
+{
+"r": "aura",
+"n": "Costa de Beauregard",
+"t": "Chambéry",
+"lat": 45.5833,
+"lon": 5.9091
+},
+{
+"r": "aura",
+"n": "Vivarais Formation",
+"t": "Tournon-sur-Rhône",
+"lat": 45.0532,
+"lon": 4.8142
+},
+{
+"r": "aura",
+"n": "LYPPRA",
+"t": "La Mure",
+"lat": 44.9099,
+"lon": 5.7883
+},
+{
+"r": "aura",
+"n": "Horace Bénédicte de Saussure",
+"t": "Combloux",
+"lat": 45.8913,
+"lon": 6.6359
+},
+{
+"r": "aura",
+"n": "ISETA-ECA",
+"t": "Annecy",
+"lat": 45.9007,
+"lon": 6.118
+},
+{
+"r": "aura",
+"n": "ISVT",
+"t": "Vals-près-le-Puy",
+"lat": 45.0231,
+"lon": 3.8655
+},
+{
+"r": "aura",
+"n": "Le Puits de l’Aune",
+"t": "Feurs",
+"lat": 45.7317,
+"lon": 4.2225
+},
+{
+"r": "aura",
+"n": "La Pélissière",
+"t": "Tournon-sur-Rhône",
+"lat": 45.0532,
+"lon": 4.8142
+},
+{
+"r": "aura",
+"n": "LAP d’Annonay",
+"t": "Annonay",
+"lat": 45.2463,
+"lon": 4.6521
+},
+{
+"r": "aura",
+"n": "Les Mandailles",
+"t": "Châteauneuf-de-Galaure",
+"lat": 45.2355,
+"lon": 4.9593
+},
+{
+"r": "aura",
+"n": "Val de Drôme",
+"t": "Montéléger",
+"lat": 44.8549,
+"lon": 4.9284
+},
+{
+"r": "aura",
+"n": "Jean Monnet",
+"t": "Saint-Symphorien-sur-Coise",
+"lat": 45.6312,
+"lon": 4.4503
+},
+{
+"r": "aura",
+"n": "Paul Claudel",
+"t": "Villemoirieu",
+"lat": 45.7143,
+"lon": 5.2319
+},
+{
+"r": "aura",
+"n": "LEAP d’Ennezat",
+"t": "Ennezat",
+"lat": 45.8949,
+"lon": 3.2156
+},
+{
+"r": "aura",
+"n": "Saint Sorlin",
+"t": "Saint-Sorlin-en-Bugey",
+"lat": 45.8861,
+"lon": 5.3768
+},
+{
+"r": "aura",
+"n": "Saint Vincent La Présentation",
+"t": "Saint-Flour",
+"lat": 45.0281,
+"lon": 3.0819
+},
+{
+"r": "aura",
+"n": "Saint André",
+"t": "Sury-le-Comtal",
+"lat": 45.5413,
+"lon": 4.1816
+},
+{
+"r": "aura",
+"n": "Jeanne Antide",
+"t": "Reignier",
+"lat": 46.1354,
+"lon": 6.2617
+},
+{
+"r": "bretagne",
+"n": "Kerustum",
+"t": "Quimper",
+"lat": 47.9976,
+"lon": -4.0917
+},
+{
+"r": "bretagne",
+"n": "Sainte Marie",
+"t": "Plouigneau",
+"lat": 48.5732,
+"lon": -3.7036
+},
+{
+"r": "bretagne",
+"n": "Kerbernez",
+"t": "Plomelin",
+"lat": 47.9356,
+"lon": -4.1504
+},
+{
+"r": "bretagne",
+"n": "Le Nivot",
+"t": "Lopérec",
+"lat": 48.3019,
+"lon": -4.0344
+},
+{
+"r": "bretagne",
+"n": "Le Cleusmeur",
+"t": "Lesneven",
+"lat": 48.5807,
+"lon": -4.3137
+},
+{
+"r": "bretagne",
+"n": "La Ville Davy",
+"t": "Quessoy",
+"lat": 48.4273,
+"lon": -2.6573
+},
+{
+"r": "bretagne",
+"n": "Le Restmeur",
+"t": "Pabu",
+"lat": 48.5826,
+"lon": -3.1436
+},
+{
+"r": "bretagne",
+"n": "Xavier Grall",
+"t": "Loudéac",
+"lat": 48.1739,
+"lon": -2.7515
+},
+{
+"r": "bretagne",
+"n": "Saint Ilan",
+"t": "Langueux",
+"lat": 48.5,
+"lon": -2.7097
+},
+{
+"r": "bretagne",
+"n": "Pommerit",
+"t": "La Roche-Jaudy",
+"lat": 48.7,
+"lon": -3.17
+},
+{
+"r": "bretagne",
+"n": "Dominique Savio",
+"t": "Dinan",
+"lat": 48.4463,
+"lon": -2.0507
+},
+{
+"r": "bretagne",
+"n": "Saint-Nicolas La Providence",
+"t": "Montauban-de-Bretagne",
+"lat": 48.2027,
+"lon": -2.0652
+},
+{
+"r": "bretagne",
+"n": "Saint Yves",
+"t": "Bain-de-Bretagne",
+"lat": 47.8304,
+"lon": -1.6767
+},
+{
+"r": "bretagne",
+"n": "Jeanne Jugan",
+"t": "Tinténiac",
+"lat": 48.3234,
+"lon": -1.8298
+},
+{
+"r": "bretagne",
+"n": "Groupe A. de St Exupéry – Jeanne Jugan",
+"t": "Vitré",
+"lat": 48.114,
+"lon": -1.1935
+},
+{
+"r": "bretagne",
+"n": "JB Le Taillandier",
+"t": "Saint-Aubin-du-Cormier",
+"lat": 48.2583,
+"lon": -1.4218
+},
+{
+"r": "bretagne",
+"n": "ISSAT",
+"t": "Redon",
+"lat": 47.6605,
+"lon": -2.0812
+},
+{
+"r": "bretagne",
+"n": "Groupe A. de St Exupéry – Rose de Lima",
+"t": "La Guerche-de-Bretagne",
+"lat": 47.9444,
+"lon": -1.2443
+},
+{
+"r": "bretagne",
+"n": "JB Le Taillandier",
+"t": "Fougères",
+"lat": 48.353,
+"lon": -1.1942
+},
+{
+"r": "bretagne",
+"n": "Les Vergers",
+"t": "Dol-de-Bretagne",
+"lat": 48.5375,
+"lon": -1.7412
+},
+{
+"r": "bretagne",
+"n": "Groupe A. de St Exupéry – Pier Giorgio Frassati",
+"t": "Rennes",
+"lat": 48.1116,
+"lon": -1.6816
+},
+{
+"r": "bretagne",
+"n": "Kerlebost",
+"t": "Pontivy",
+"lat": 48.0739,
+"lon": -2.9704
+},
+{
+"r": "bretagne",
+"n": "Groupe La Touche",
+"t": "Ploërmel",
+"lat": 47.9217,
+"lon": -2.3833
+},
+{
+"r": "bretagne",
+"n": "Groupe La Touche",
+"t": "Malestroit",
+"lat": 47.8068,
+"lon": -2.3866
+},
+{
+"r": "bretagne",
+"n": "Anne de Bretagne",
+"t": "Locminé",
+"lat": 47.8807,
+"lon": -2.837
+},
+{
+"r": "bretagne",
+"n": "Ker Anna",
+"t": "Kervignac",
+"lat": 47.7687,
+"lon": -3.2473
+},
+{
+"r": "bretagne",
+"n": "Saint-Yves",
+"t": "Gourin",
+"lat": 48.1363,
+"lon": -3.6031
+},
+{
+"r": "bretagne",
+"n": "Kerplouz-LaSalle",
+"t": "Auray",
+"lat": 47.6673,
+"lon": -2.991
+},
+{
+"r": "bfc",
+"n": "Jeanne d’Arc",
+"t": "Pontarlier",
+"lat": 46.9124,
+"lon": 6.3891
+},
+{
+"r": "bfc",
+"n": "LaSalle",
+"t": "Levier",
+"lat": 46.9602,
+"lon": 6.1118
+},
+{
+"r": "bfc",
+"n": "François-Xavier",
+"t": "Besançon",
+"lat": 47.2558,
+"lon": 6.0195
+},
+{
+"r": "bfc",
+"n": "Notre-Dame",
+"t": "Louhans",
+"lat": 46.6351,
+"lon": 5.2383
+},
+{
+"r": "bfc",
+"n": "Saint Joseph",
+"t": "Les Fontenelles",
+"lat": 47.1926,
+"lon": 6.756
+},
+{
+"r": "bfc",
+"n": "Reine Antier",
+"t": "Saint-Martin-en-Bresse",
+"lat": 46.8052,
+"lon": 5.0601
+},
+{
+"r": "bfc",
+"n": "Saint Dominique",
+"t": "Saulieu",
+"lat": 47.2837,
+"lon": 4.232
+},
+{
+"r": "bfc",
+"n": "Sainte Marie",
+"t": "Gray",
+"lat": 47.431,
+"lon": 5.6095
+},
+{
+"r": "bfc",
+"n": "Haut Nivernais",
+"t": "Varzy",
+"lat": 47.3565,
+"lon": 3.3873
+},
+{
+"r": "cvl",
+"n": "Nermont",
+"t": "Châteaudun",
+"lat": 48.076,
+"lon": 1.3263
+},
+{
+"r": "cvl",
+"n": "Sainte Cécile",
+"t": "Montoire-sur-le-Loir",
+"lat": 47.766,
+"lon": 0.8548
+},
+{
+"r": "cvl",
+"n": "Boissay",
+"t": "Fougères-sur-Bièvre",
+"lat": 47.4496,
+"lon": 1.3406
+},
+{
+"r": "cvl",
+"n": "Saint-Cyran",
+"t": "Saint-Cyran-du-Jambot",
+"lat": 47.0217,
+"lon": 1.1572
+},
+{
+"r": "cvl",
+"n": "Bengy-sur-Craon",
+"t": "Bengy-sur-Craon",
+"lat": 46.9997,
+"lon": 2.7335
+},
+{
+"r": "cvl",
+"n": "Gabriel Bridet",
+"t": "Anet",
+"lat": 48.8526,
+"lon": 1.4422
+},
+{
+"r": "cvl",
+"n": "Franz Stock",
+"t": "Mignières",
+"lat": 48.3606,
+"lon": 1.4232
+},
+{
+"r": "ge",
+"n": "La Providence",
+"t": "Harol",
+"lat": 48.1439,
+"lon": 6.247
+},
+{
+"r": "ge",
+"n": "Les Cordeliers",
+"t": "Arcis-sur-Aube",
+"lat": 48.5275,
+"lon": 4.1423
+},
+{
+"r": "ge",
+"n": "Sainte Maure",
+"t": "Sainte-Maure",
+"lat": 48.356,
+"lon": 4.0721
+},
+{
+"r": "ge",
+"n": "LaSalle Reims-Thillois",
+"t": "Reims",
+"lat": 49.2524,
+"lon": 4.039
+},
+{
+"r": "ge",
+"n": "Notre Dame",
+"t": "Maubert-Fontaine",
+"lat": 49.8827,
+"lon": 4.4334
+},
+{
+"r": "hdf",
+"n": "Saint Roch",
+"t": "Estaires",
+"lat": 50.6548,
+"lon": 2.722
+},
+{
+"r": "hdf",
+"n": "Coulogne",
+"t": "Coulogne",
+"lat": 50.9176,
+"lon": 1.8843
+},
+{
+"r": "hdf",
+"n": "Saint Joseph de Cluny",
+"t": "Estrées-Saint-Denis",
+"lat": 49.426,
+"lon": 2.629
+},
+{
+"r": "hdf",
+"n": "Sainte Colette",
+"t": "Corbie",
+"lat": 49.9207,
+"lon": 2.4948
+},
+{
+"r": "hdf",
+"n": "Robert Schuman",
+"t": "Chauny",
+"lat": 49.6192,
+"lon": 3.2195
+},
+{
+"r": "hdf",
+"n": "Institut d’Hazebrouck",
+"t": "Hazebrouck",
+"lat": 50.7264,
+"lon": 2.5384
+},
+{
+"r": "hdf",
+"n": "Charles Quentin",
+"t": "Pierrefonds",
+"lat": 49.3481,
+"lon": 2.9645
+},
+{
+"r": "hdf",
+"n": "Genech",
+"t": "Genech",
+"lat": 50.5297,
+"lon": 3.2216
+},
+{
+"r": "hdf",
+"n": "Charles Brasseur",
+"t": "Bourbourg",
+"lat": 50.9424,
+"lon": 2.2034
+},
+{
+"r": "hdf",
+"n": "Sainte Marie",
+"t": "Aire-sur-la-Lys",
+"lat": 50.6442,
+"lon": 2.3938
+},
+{
+"r": "hdf",
+"n": "Saint Joseph",
+"t": "Bucquoy",
+"lat": 50.1452,
+"lon": 2.6959
+},
+{
+"r": "hdf",
+"n": "Sainte Croix",
+"t": "Cambrai",
+"lat": 50.1707,
+"lon": 3.2414
+},
+{
+"r": "hdf",
+"n": "Bavay",
+"t": "Bavay",
+"lat": 50.2942,
+"lon": 3.8037
+},
+{
+"r": "hdf",
+"n": "IETP",
+"t": "Hoymille",
+"lat": 50.972,
+"lon": 2.4547
+},
+{
+"r": "hdf",
+"n": "Savy Berlette",
+"t": "Savy-Berlette",
+"lat": 50.3551,
+"lon": 2.5584
+},
+{
+"r": "hdf",
+"n": "Anchin",
+"t": "Pecquencourt",
+"lat": 50.377,
+"lon": 3.2171
+},
+{
+"r": "hdf",
+"n": "Saint Éloi",
+"t": "Bapaume",
+"lat": 50.1008,
+"lon": 2.8547
+},
+{
+"r": "normandie",
+"n": "Yves Vérel",
+"t": "Nonant-le-Pin",
+"lat": 48.7035,
+"lon": 0.2075
+},
+{
+"r": "normandie",
+"n": "Giel Don Bosco",
+"t": "Giel-Courteilles",
+"lat": 48.766,
+"lon": -0.2076
+},
+{
+"r": "normandie",
+"n": "Institut Lemonnier",
+"t": "Caen",
+"lat": 49.1852,
+"lon": -0.3692
+},
+{
+"r": "normandie",
+"n": "LaSalle",
+"t": "Montebourg",
+"lat": 49.4979,
+"lon": -1.3863
+},
+{
+"r": "normandie",
+"n": "Saint Joseph",
+"t": "Mesnières-en-Bray",
+"lat": 49.7655,
+"lon": 1.3878
+},
+{
+"r": "normandie",
+"n": "Tourville",
+"t": "Pont-Audemer",
+"lat": 49.3464,
+"lon": 0.5211
+},
+{
+"r": "na",
+"n": "L’Ermitage",
+"t": "Agen",
+"lat": 44.2029,
+"lon": 0.6263
+},
+{
+"r": "na",
+"n": "L’Oustal",
+"t": "Villeneuve-sur-Lot",
+"lat": 44.4251,
+"lon": 0.742
+},
+{
+"r": "na",
+"n": "La Perrière",
+"t": "La Roche-Rigault",
+"lat": 46.9698,
+"lon": 0.17
+},
+{
+"r": "na",
+"n": "Nay Baudreix",
+"t": "Nay",
+"lat": 43.1766,
+"lon": -0.2624
+},
+{
+"r": "na",
+"n": "Notre Dame",
+"t": "Sauveterre-de-Béarn",
+"lat": 43.411,
+"lon": -0.933
+},
+{
+"r": "na",
+"n": "Le Cluzeau",
+"t": "Sigoulès",
+"lat": 44.8,
+"lon": 0.42
+},
+{
+"r": "na",
+"n": "Frantses Enia",
+"t": "Saint-Jean-Pied-de-Port",
+"lat": 43.1597,
+"lon": -1.2351
+},
+{
+"r": "na",
+"n": "LARPS de Soule",
+"t": "Mauléon-Licharre",
+"lat": 43.2172,
+"lon": -0.8849
+},
+{
+"r": "na",
+"n": "ISNAB",
+"t": "Villenave-d’Ornon",
+"lat": 44.7737,
+"lon": -0.558
+},
+{
+"r": "na",
+"n": "FARE 16",
+"t": "Ruffec",
+"lat": 46.0395,
+"lon": 0.1991
+},
+{
+"r": "na",
+"n": "Roc Fleuri",
+"t": "Ruffec",
+"lat": 46.0395,
+"lon": 0.1991
+},
+{
+"r": "na",
+"n": "Armand David",
+"t": "Hasparren",
+"lat": 43.399,
+"lon": -1.3254
+},
+{
+"r": "na",
+"n": "Claire Champagne",
+"t": "Segonzac",
+"lat": 45.6183,
+"lon": -0.2163
+},
+{
+"r": "na",
+"n": "Sainte Élisabeth",
+"t": "Saint-Pandelon",
+"lat": 43.6684,
+"lon": -1.0382
+},
+{
+"r": "na",
+"n": "Le Val de l’Ouin",
+"t": "Mauléon",
+"lat": 46.9465,
+"lon": -0.7476
+},
+{
+"r": "na",
+"n": "LaSalle Saint Antoine",
+"t": "Bois",
+"lat": 45.4822,
+"lon": -0.6142
+},
+{
+"r": "na",
+"n": "Saubrigues",
+"t": "Saubrigues",
+"lat": 43.6076,
+"lon": -1.3224
+},
+{
+"r": "na",
+"n": "Saint Christophe",
+"t": "Saint-Pée-sur-Nivelle",
+"lat": 43.3572,
+"lon": -1.5557
+},
+{
+"r": "na",
+"n": "Jean Errecart",
+"t": "Saint-Palais",
+"lat": 43.3155,
+"lon": -1.0384
+},
+{
+"r": "na",
+"n": "Saint-Clément de Cudos",
+"t": "Cudos",
+"lat": 44.3776,
+"lon": -0.1881
+},
+{
+"r": "occitanie",
+"n": "André Alquier",
+"t": "Saint-Amans-Soult",
+"lat": 43.4646,
+"lon": 2.4772
+},
+{
+"r": "occitanie",
+"n": "Vaxergues",
+"t": "Saint-Affrique",
+"lat": 43.9655,
+"lon": 2.8667
+},
+{
+"r": "occitanie",
+"n": "Sainte Françoise la Cadène",
+"t": "Labège",
+"lat": 43.5396,
+"lon": 1.5201
+},
+{
+"r": "occitanie",
+"n": "François Marty",
+"t": "Monteils",
+"lat": 44.2647,
+"lon": 1.9889
+},
+{
+"r": "occitanie",
+"n": "Clair Foyer",
+"t": "Caussade",
+"lat": 44.1579,
+"lon": 1.5445
+},
+{
+"r": "occitanie",
+"n": "Rignac",
+"t": "Rignac",
+"lat": 44.4042,
+"lon": 2.2944
+},
+{
+"r": "occitanie",
+"n": "Terre Nouvelle",
+"t": "Marvejols",
+"lat": 44.5569,
+"lon": 3.2877
+},
+{
+"r": "occitanie",
+"n": "Bonne Terre",
+"t": "Pézenas",
+"lat": 43.4636,
+"lon": 3.4158
+},
+{
+"r": "occitanie",
+"n": "Le Roc Blanc",
+"t": "Ganges",
+"lat": 43.945,
+"lon": 3.7055
+},
+{
+"r": "occitanie",
+"n": "Le Savès",
+"t": "Rieumes",
+"lat": 43.4122,
+"lon": 1.1139
+},
+{
+"r": "occitanie",
+"n": "L’Oustal",
+"t": "Montastruc-la-Conseillère",
+"lat": 43.7229,
+"lon": 1.5894
+},
+{
+"r": "occitanie",
+"n": "Louis Édouard Cestac",
+"t": "Gigean",
+"lat": 43.494,
+"lon": 3.7238
+},
+{
+"r": "occitanie",
+"n": "Les Buissonnets",
+"t": "Capestang",
+"lat": 43.322,
+"lon": 3.049
+},
+{
+"r": "occitanie",
+"n": "Le Mas Blanc",
+"t": "Bourg-Madame",
+"lat": 42.438,
+"lon": 1.9611
+},
+{
+"r": "occitanie",
+"n": "Marie Sagnier",
+"t": "Clermont-l’Hérault",
+"lat": 43.6341,
+"lon": 3.4125
+},
+{
+"r": "occitanie",
+"n": "Jeanne de Lestonnac",
+"t": "Beaumont-de-Lomagne",
+"lat": 43.8764,
+"lon": 1.0108
+},
+{
+"r": "occitanie",
+"n": "BeauSoleil",
+"t": "Céret",
+"lat": 42.4742,
+"lon": 2.752
+},
+{
+"r": "occitanie",
+"n": "Touscayrats",
+"t": "Verdalle",
+"lat": 43.4974,
+"lon": 2.1799
+},
+{
+"r": "occitanie",
+"n": "Saint-Joseph",
+"t": "Limoux",
+"lat": 43.0497,
+"lon": 2.2408
+},
+{
+"r": "occitanie",
+"n": "L’Amandier",
+"t": "Lézignan-Corbières",
+"lat": 43.2039,
+"lon": 2.7619
+},
+{
+"r": "occitanie",
+"n": "Emmanuel d’Alzon",
+"t": "Vestric-et-Candiac",
+"lat": 43.7353,
+"lon": 4.2637
+},
+{
+"r": "occitanie",
+"n": "La Raque",
+"t": "Lasbordes",
+"lat": 43.3006,
+"lon": 2.0629
+},
+{
+"r": "occitanie",
+"n": "La Rouatière",
+"t": "Souilhanels",
+"lat": 43.3556,
+"lon": 1.9163
+},
+{
+"r": "occitanie",
+"n": "Émile de Rodat",
+"t": "Pézens",
+"lat": 43.2556,
+"lon": 2.2492
+},
+{
+"r": "occitanie",
+"n": "La Salle Saint Christophe",
+"t": "Masseube",
+"lat": 43.4335,
+"lon": 0.5856
+},
+{
+"r": "pdl",
+"n": "Établières",
+"t": "La Roche-sur-Yon",
+"lat": 46.6675,
+"lon": -1.4086
+},
+{
+"r": "pdl",
+"n": "Val de Sarthe",
+"t": "Sablé-sur-Sarthe",
+"lat": 47.8378,
+"lon": -0.3555
+},
+{
+"r": "pdl",
+"n": "Nazareth",
+"t": "Ruillé-sur-Loir",
+"lat": 47.76,
+"lon": 0.64
+},
+{
+"r": "pdl",
+"n": "Le Tertre",
+"t": "La Ferté-Bernard",
+"lat": 48.1852,
+"lon": 0.6342
+},
+{
+"r": "pdl",
+"n": "Rochefeuille",
+"t": "Mayenne",
+"lat": 48.3075,
+"lon": -0.6142
+},
+{
+"r": "pdl",
+"n": "Orion",
+"t": "Évron",
+"lat": 48.1518,
+"lon": -0.3895
+},
+{
+"r": "pdl",
+"n": "Robert Schuman",
+"t": "Château-Gontier",
+"lat": 47.8289,
+"lon": -0.7384
+},
+{
+"r": "pdl",
+"n": "Pouillé",
+"t": "Les Ponts-de-Cé",
+"lat": 47.4267,
+"lon": -0.5132
+},
+{
+"r": "pdl",
+"n": "Jeanne-Delanoue",
+"t": "Cholet",
+"lat": 47.0457,
+"lon": -0.8767
+},
+{
+"r": "pdl",
+"n": "Robert d’Arbrissel",
+"t": "Chemillé",
+"lat": 47.2208,
+"lon": -0.7042
+},
+{
+"r": "pdl",
+"n": "ESA",
+"t": "Angers",
+"lat": 47.4764,
+"lon": -0.5557
+},
+{
+"r": "pdl",
+"n": "Les Buissonnets",
+"t": "Angers",
+"lat": 47.4764,
+"lon": -0.5557
+},
+{
+"r": "pdl",
+"n": "Kerguenec",
+"t": "Saint-Molf",
+"lat": 47.3887,
+"lon": -2.4146
+},
+{
+"r": "pdl",
+"n": "Gabriel Deshayes",
+"t": "Saint-Gildas-des-Bois",
+"lat": 47.5084,
+"lon": -2.0588
+},
+{
+"r": "pdl",
+"n": "L’Erdre",
+"t": "Nort-sur-Erdre",
+"lat": 47.4471,
+"lon": -1.518
+},
+{
+"r": "pdl",
+"n": "Saint Martin",
+"t": "Machecoul",
+"lat": 47.0003,
+"lon": -1.8179
+},
+{
+"r": "pdl",
+"n": "Saint Gabriel Nantes Océan",
+"t": "Le Pellerin",
+"lat": 47.224,
+"lon": -1.8263
+},
+{
+"r": "pdl",
+"n": "Charles Péguy",
+"t": "Gorges",
+"lat": 47.1044,
+"lon": -1.3118
+},
+{
+"r": "pdl",
+"n": "Saint Clair",
+"t": "Derval",
+"lat": 47.658,
+"lon": -1.6783
+},
+{
+"r": "pdl",
+"n": "Saint Joseph",
+"t": "Châteaubriant",
+"lat": 47.7225,
+"lon": -1.3867
+},
+{
+"r": "pdl",
+"n": "Briacé",
+"t": "Le Landreau",
+"lat": 47.2074,
+"lon": -1.2995
+},
+{
+"r": "pdl",
+"n": "Jean-Baptiste Eriau",
+"t": "Ancenis",
+"lat": 47.3841,
+"lon": -1.1847
+},
+{
+"r": "paca",
+"n": "Provence Verte",
+"t": "Saint-Maximin-la-Sainte-Baume",
+"lat": 43.4509,
+"lon": 5.86
+},
+{
+"r": "paca",
+"n": "Les Chênes",
+"t": "Carpentras",
+"lat": 44.0593,
+"lon": 5.0613
+},
+{
+"r": "paca",
+"n": "Saint Jean le Baptiste",
+"t": "Valréas",
+"lat": 44.3774,
+"lon": 4.9932
+},
+{
+"r": "paca",
+"n": "Fontlongue",
+"t": "Miramas",
+"lat": 43.5856,
+"lon": 5.0134
+},
+{
+"r": "idf",
+"n": "Fénelon",
+"t": "Vaujours",
+"lat": 48.9329,
+"lon": 2.5796
+},
+{
+"r": "idf",
+"n": "ETSA",
+"t": "Magnanville",
+"lat": 48.9686,
+"lon": 1.6881
+},
+{
+"r": "idf",
+"n": "Le Buat",
+"t": "Maule",
+"lat": 48.9072,
+"lon": 1.8396
+},
+{
+"r": "idf",
+"n": "LaSalle",
+"t": "Igny",
+"lat": 48.7368,
+"lon": 2.2227
+},
+{
+"r": "om",
+"n": "Do Neva",
+"t": "Houaïlou (Nouvelle-Calédonie)",
+"lat": -21.28,
+"lon": 165.63
+},
+{
+"r": "om",
+"n": "Cluny",
+"t": "Sainte-Suzanne (La Réunion)",
+"lat": -20.91,
+"lon": 55.6
+},
+{
+"r": "om",
+"n": "Cécile Cheviet",
+"t": "Saint-Laurent-du-Maroni (Guyane)",
+"lat": 5.5,
+"lon": -54.03
+},
+{
+"r": "om",
+"n": "John Doom",
+"t": "Taravao (Polynésie française)",
+"lat": -17.73,
+"lon": -149.31
+},
+{
+"r": "om",
+"n": "Saint Athanase",
+"t": "Taiohae (Polynésie française (Marquises))",
+"lat": -8.91,
+"lon": -140.1
+}
+]

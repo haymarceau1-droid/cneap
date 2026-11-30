@@ -52,3 +52,15 @@ Styles des pages intérieures : `assets/css/pages.css`.
 
 Données de démonstration à remplacer : établissements (liste fictive), offres d'emploi, publications (pas de PDF),
 textes des filières/articles/repères, textes légaux, formulaire de contact (aucun envoi).
+
+## Carte et liste des établissements
+
+`etablissements.html` affiche les 181 établissements du réseau (relevé de https://cneap.fr/nos-etablissements/, novembre 2026)
+sur une carte de France SVG interactive (zoom par région, survol, recherche, outre-mer en encart), sans service de cartes externe.
+
+- Données : `src/data/etablissements_raw.py` (région, nom, commune) → `python3 scripts/build_map_data.py <chemin>/france-geojson`
+  produit `src/data/etablissements.json` et `assets/js/etablissements-data.js` (contours + points).
+  Contours : https://github.com/gregoiredavid/france-geojson. Les points sont placés au centre de la commune (pas à l'adresse exacte) ;
+  quelques communes absentes du fond de carte ont des coordonnées saisies à la main (voir le script).
+- Pour ajouter ou corriger un établissement : modifier `etablissements_raw.py`, relancer le script puis `python3 build.py`.
+- À compléter plus tard : adresse, téléphone, formations, dates de portes ouvertes et lien de fiche pour chaque établissement.

@@ -13,6 +13,7 @@ ROOT = Path(__file__).parent
 SRC = ROOT / "src"
 SITE = "CNEAP"
 ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>'
+PIN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.800-7 11-7 11z"/><circle cx="12" cy="10" r="2.500"/></svg>'
 SEARCH = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>'
 
 partial = lambda n: (SRC / "partials" / n).read_text(encoding="utf-8")
@@ -20,7 +21,7 @@ partial = lambda n: (SRC / "partials" / n).read_text(encoding="utf-8")
 # ----------------------------------------------------------------------------
 # Coquille commune
 # ----------------------------------------------------------------------------
-def shell(slug, title, desc, main, home=False):
+def shell(slug, title, desc, main, home=False, scripts=()):
     css = '' if home else '\n<link rel="stylesheet" href="assets/css/pages.css">'
     return f'''<!doctype html>
 <html lang="fr" class="no-js">
@@ -55,6 +56,7 @@ def shell(slug, title, desc, main, home=False):
 
 <script src="assets/js/main.js" defer></script>
 <script src="assets/js/cookies.js" defer></script>
+{"".join(f'<script src="assets/js/{s}" defer></script>' + chr(10) for s in scripts).rstrip()}
 </body>
 </html>
 '''
@@ -218,7 +220,11 @@ OFFERS = [
 ]
 CATS = [("enseignement","Enseignement &amp; formation","pedagogie"),("education","Éducation &amp; vie scolaire","eleves-verger"),("administration","Administration &amp; gestion","vente"),("exploitations","Exploitations &amp; ateliers","machinisme")]
 
-DEMO_ETABS = [
+import json, sys
+sys.path.insert(0, str(SRC / "data"))
+from etablissements_raw import R as REGCODE, SLUG as REGSLUG  # noqa: E402
+ETABS = json.loads((SRC / "data" / "etablissements.json").read_text(encoding="utf-8"))
+DEMO_ETABS_UNUSED = [
  ("pays-de-la-loire","Lycée agricole","vigne-et-vin|cheval"),("bretagne","Lycée agricole","elevage|paysage"),("occitanie","CFA / CFPPA","vigne-et-vin|agroalimentaire"),
  ("normandie","Lycée agricole","cheval|elevage"),("nouvelle-aquitaine","Lycée agricole","foret|environnement"),("auvergne-rhone-alpes","Lycée agricole","services|vente"),
  ("grand-est","Lycée agricole","vigne-et-vin|machinisme"),("hauts-de-france","CFA / CFPPA","productions-vegetales"),("centre-val-de-loire","Lycée agricole","horticulture|paysage"),
@@ -319,20 +325,32 @@ def page_filiere(f, idx):
     write(f"filiere-{f['slug']}.html", shell(f["slug"], f"{f['name']} — filière — CNEAP", f["intro"], main))
 
 def page_etablissements():
-    chips = '<button type="button" class="is-on" data-region-chip="all">Toutes les régions</button>' + "".join(f'<button type="button" data-region-chip="{s}">{n}</button>' for n, s in REGIONS)
-    rname = {s: n for n, s in REGIONS}
-    cards = ""
-    for i, (reg, typ, fils) in enumerate(DEMO_ETABS, 1):
-        tags = "".join(f"<span>{FILNAME[x]}</span>" for x in fils.split("|"))
-        cards += f'''<a class="etab" href="contact.html" data-region="{reg}"><small>{typ}</small><h3>Établissement de démonstration n°{i}</h3><p>Ville à renseigner · {rname[reg]}</p><div class="tags">{tags}</div></a>'''
+    counts = {}
+    for e in ETABS: counts[e["r"]] = counts.get(e["r"], 0) + 1
+    chips = f'<button type="button" class="is-on" data-region-chip="all">Toute la France <small>{len(ETABS)}</small></button>' + "".join(
+        f'<button type="button" data-region-chip="{c}" data-slug="{REGSLUG[c]}">{REGCODE[c]} <small>{counts[c]}</small></button>' for c in REGCODE)
+    items = ""
+    for i, e in enumerate(ETABS):
+        items += (f'<li class="etab" data-i="{i}" data-region="{e["r"]}" tabindex="-1">'
+                  f'<small>{REGCODE[e["r"]]}</small><h3>{escape(e["n"])}</h3><p>{escape(e["t"] or "")}</p>'
+                  f'<button type="button" class="etab__loc" aria-label="Localiser {escape(e["n"], quote=True)} sur la carte">{PIN}<span>Voir sur la carte</span></button></li>')
     main = f'''{crumbs(("Établissements", None))}
-{phero("Trouver un<br>établissement", "Plus de 180 établissements dans toute la France. Cherchez par nom, ville ou code postal, ou parcourez le réseau par région.", center=True)}
-<section class="wrap" data-finder style="padding-bottom:clamp(48px,6vw,88px)">
-  <form class="finder__search reveal" role="search" onsubmit="return false">{SEARCH}<input type="search" placeholder="Nom, ville, code postal" aria-label="Rechercher un établissement"><button aria-label="Lancer la recherche">{ARROW}</button></form>
+{phero("Trouver un<br>établissement", f"{len(ETABS)} établissements dans toute la France, de la métropole aux outre-mer. Cherchez par nom ou par ville, ou explorez la carte par région.", center=True)}
+<section class="wrap finder" data-finder style="padding-bottom:clamp(48px,6vw,88px)">
+  <form class="finder__search reveal" role="search" onsubmit="return false">{SEARCH}<input type="search" placeholder="Nom ou ville" aria-label="Rechercher un établissement"><button aria-label="Lancer la recherche">{ARROW}</button></form>
   <div class="chipbar reveal" style="--d:.1s" role="group" aria-label="Filtrer par région">{chips}</div>
-  <div class="results__bar"><span data-result-count>9 établissements</span><small>Données de démonstration</small></div>
-  <div class="etab-list">{cards}</div>
-  <p class="empty" data-empty hidden>Aucun établissement ne correspond à votre recherche.</p>
+  <div class="finder__grid">
+    <div class="finder__list">
+      <div class="results__bar"><span data-result-count aria-live="polite">{len(ETABS)} établissements</span><small>Relevé cneap.fr</small></div>
+      <ul class="etab-list" data-list>{items}</ul>
+      <p class="empty" data-empty hidden>Aucun établissement ne correspond à votre recherche.</p>
+    </div>
+    <div class="map" data-map aria-label="Carte des établissements du réseau CNEAP">
+      <div class="map__stage"><noscript><p class="empty">La carte nécessite JavaScript : la liste ci-contre reste complète.</p></noscript></div>
+      <div class="map__tip" role="status" hidden></div>
+      <button type="button" class="map__reset" data-map-reset hidden>Voir toute la France</button>
+    </div>
+  </div>
 </section>
 <section id="portes-ouvertes" class="jpo-band">
   <img src="assets/img/eleves-verger.webp" alt="Des élèves dans un verger" loading="lazy">
@@ -344,7 +362,7 @@ def page_etablissements():
   <article class="step reveal" style="padding-top:36px"><span class="step__n">03</span><h3>S’inscrire</h3><p>Contactez directement l’établissement choisi.</p><a class="ulink" href="contact.html">Nous contacter</a></article>
   <a class="step-card" href="metiers.html"><div><h3>Quelle formation<br>pour moi ?</h3><span>12 filières →</span></div><img src="assets/img/paysage.webp" alt="" loading="lazy"></a>
 </section>'''
-    write("etablissements.html", shell("etablissements", "Trouver un établissement — CNEAP", "Recherchez parmi plus de 180 établissements d’enseignement agricole privés, par nom, ville, code postal ou région.", main))
+    write("etablissements.html", shell("etablissements", "Trouver un établissement — CNEAP", f"Carte et liste des {len(ETABS)} établissements d’enseignement agricole privés du réseau CNEAP, par région, nom ou ville.", main, scripts=("etablissements-data.js", "etablissements.js")))
 
 def page_qui():
     main = f'''{crumbs(("Qui sommes-nous ?", None))}

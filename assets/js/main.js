@@ -116,30 +116,6 @@
     if (q && $(`button[data-filter="${q}"]`, tabs)) applyFilter(tabs, q);
   });
 
-  /* ---------- Établissements : recherche + régions (données de démonstration) ---------- */
-  const finder = $('[data-finder]');
-  if (finder) {
-    const input = $('input', finder), cards = $$('[data-region]', finder), count = $('[data-result-count]', finder);
-    const chips = $$('[data-region-chip]', finder);
-    const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-    let region = new URLSearchParams(location.search).get('region') || 'all';
-    const render = () => {
-      const q = norm(input.value.trim());
-      let n = 0;
-      cards.forEach(c => {
-        const ok = (region === 'all' || c.dataset.region === region) && (!q || norm(c.textContent).includes(q));
-        c.hidden = !ok; if (ok) n++;
-      });
-      chips.forEach(c => c.classList.toggle('is-on', c.dataset.regionChip === region));
-      count.textContent = n + (n > 1 ? ' établissements' : ' établissement');
-      $('[data-empty]', finder).hidden = n > 0;
-    };
-    chips.forEach(c => c.addEventListener('click', () => { region = c.dataset.regionChip; render(); }));
-    input.addEventListener('input', render);
-    $('form', finder).addEventListener('submit', e => { e.preventDefault(); render(); });
-    render();
-  }
-
   /* ---------- Formulaire de contact (maquette : pas d'envoi) ---------- */
   const form = $('[data-contact-form]');
   if (form) form.addEventListener('submit', e => {
