@@ -21,6 +21,18 @@ partial = lambda n: (SRC / "partials" / n).read_text(encoding="utf-8")
 # ----------------------------------------------------------------------------
 # Coquille commune
 # ----------------------------------------------------------------------------
+SECTION = {"metiers": "metiers.html", "etablissements": "etablissements.html", "qui": "qui-sommes-nous.html", "emploi": "emploi.html",
+           "certificateur": "certificateur.html", "actualites": "actualites.html", "publications": "publications.html", "contact": "contact.html"}
+
+def menu_html(slug):
+    """Menu plein écran, avec la rubrique courante marquée (aria-current)."""
+    import re as _re
+    m = partial("menu.html").strip()
+    page = SECTION.get(slug) or ("metiers.html" if slug in {f["slug"] for f in FILIERES} else None) or ("actualites.html" if slug in {a["slug"] for a in ARTICLES} else None)
+    if page:
+        m = _re.sub(r'(<li[^>]*><a href="%s")' % _re.escape(page), r'\1 aria-current="page"', m, count=1)
+    return m
+
 def shell(slug, title, desc, main, home=False, scripts=()):
     css = '' if home else '\n<link rel="stylesheet" href="assets/css/pages.css">'
     return f'''<!doctype html>
@@ -52,7 +64,7 @@ def shell(slug, title, desc, main, home=False, scripts=()):
 
 {partial("footer.html").strip()}
 
-{partial("menu.html").strip()}
+{menu_html(slug)}
 
 <script src="assets/js/main.js" defer></script>
 <script src="assets/js/cookies.js" defer></script>

@@ -123,11 +123,11 @@
   </div>
   <div class="menu__body wrap">
     <ol class="menu__list">
-      <li><button data-panel="metiers"><span class="n">01</span>Découvrir les métiers<svg viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button></li>
-      <li><button data-panel="etablissements"><span class="n">02</span>Nos établissements<svg viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button></li>
-      <li><button data-panel="qui"><span class="n">03</span>Qui sommes-nous ?<svg viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button></li>
-      <li><button data-panel="emploi"><span class="n">04</span>Offres d’emploi<svg viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button></li>
-      <li><button data-panel="certificateur"><span class="n">05</span>CNEAP Certificateur<svg viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button></li>
+      <li><a href="metiers.html" aria-current="page" data-panel="metiers"><span class="n">01</span>Découvrir les métiers<svg viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a></li>
+      <li><a href="etablissements.html" data-panel="etablissements"><span class="n">02</span>Nos établissements<svg viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a></li>
+      <li><a href="qui-sommes-nous.html" data-panel="qui"><span class="n">03</span>Qui sommes-nous ?<svg viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a></li>
+      <li><a href="emploi.html" data-panel="emploi"><span class="n">04</span>Offres d’emploi<svg viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a></li>
+      <li><a href="certificateur.html" data-panel="certificateur"><span class="n">05</span>CNEAP Certificateur<svg viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a></li>
       <li class="small"><a href="actualites.html"><span class="n">06</span>Actualités<svg viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a></li>
       <li class="small"><a href="publications.html"><span class="n">07</span>Publications<svg viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a></li>
       <li class="small"><a href="contact.html"><span class="n">08</span>Contact<svg viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a></li>
@@ -136,7 +136,8 @@
     <div class="menu__panels">
       <!-- Accueil -->
       <section class="panel is-on" data-for="home">
-        <div class="panel-hero"><img src="assets/img/eleves-verger.webp" alt=""><div><p>Trouvez votre voie parmi plus de 180 établissements</p><a class="btn btn--white" href="#etablissements" data-menu-close>Trouver une formation</a></div></div>
+        <div class="panel-hero"><img src="assets/img/eleves-verger.webp" alt=""><div><p>Trouvez votre voie parmi 181 établissements</p><a class="btn btn--white" href="#etablissements" data-menu-close>Trouver une formation</a></div></div>
+        <div class="panel-quick"><a href="etablissements.html#portes-ouvertes">Portes ouvertes</a><a href="emploi.html">Offres d’emploi</a><a href="publications.html">Publications</a><a href="contact.html">Contact</a></div>
         <dl class="panel-stats"><div><dt>42 250</dt><dd>jeunes</dd></div><div><dt>10 550</dt><dd>apprentis</dd></div><div><dt>90 %</dt><dd>de réussite</dd></div></dl>
       </section>
       <!-- Métiers -->
@@ -161,7 +162,7 @@
       <!-- Établissements -->
       <section class="panel" data-for="etablissements">
         <div class="panel-head"><h2>Trouver un établissement</h2><a href="etablissements.html">Tous les établissements →</a></div>
-        <form class="panel-search" role="search" onsubmit="return false"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" placeholder="Nom, ville, code postal" aria-label="Rechercher un établissement"><button aria-label="Rechercher"><svg viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button></form>
+        <form class="panel-search" role="search" action="etablissements.html" method="get"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" name="q" placeholder="Nom ou ville" aria-label="Rechercher un établissement"><button type="submit" aria-label="Rechercher"><svg viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button></form>
         <button class="geo" type="button"><svg viewBox="0 0 24 24"><path d="M3 11 22 2l-9 19-2-8z"/></svg>Utiliser ma position</button>
         <ul class="regions">
           <li><a href="etablissements.html?region=auvergne-rhone-alpes">Auvergne-Rhône-Alpes</a></li><li><a href="etablissements.html?region=bourgogne-franche-comte">Bourgogne-Franche-Comté</a></li><li><a href="etablissements.html?region=bretagne">Bretagne</a></li><li><a href="etablissements.html?region=centre-val-de-loire">Centre-Val de Loire</a></li><li><a href="etablissements.html?region=grand-est">Grand Est</a></li><li><a href="etablissements.html?region=hauts-de-france">Hauts-de-France</a></li><li><a href="etablissements.html?region=ile-de-france">Île-de-France</a></li><li><a href="etablissements.html?region=normandie">Normandie</a></li><li><a href="etablissements.html?region=nouvelle-aquitaine">Nouvelle-Aquitaine</a></li><li><a href="etablissements.html?region=occitanie">Occitanie</a></li><li><a href="etablissements.html?region=pays-de-la-loire">Pays de la Loire</a></li><li><a href="etablissements.html?region=paca">Provence-Alpes-Côte d’Azur</a></li><li><a href="etablissements.html?region=outre-mer">Outre-mer</a></li>
@@ -202,7 +203,7 @@
       </section>
     </div>
   </div>
-  <div class="menu__foot wrap"><span>284-288 rue Saint-Jacques, 75005 Paris</span><span>01 53 73 74 20</span><span>LinkedIn · Instagram · YouTube · Facebook</span></div>
+  <div class="menu__foot wrap"><span>284-288 rue Saint-Jacques, 75005 Paris</span><a href="tel:+33153737420">01 53 73 74 20</a><span class="menu__socials"><a href="https://www.linkedin.com/company/cneap/">LinkedIn</a><a href="https://www.instagram.com/cneap_/">Instagram</a><a href="https://www.youtube.com/@CNEAP1">YouTube</a><a href="https://www.facebook.com/cneap">Facebook</a></span></div>
 </div>
 
 <script src="assets/js/main.js" defer></script>

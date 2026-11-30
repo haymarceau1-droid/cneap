@@ -35,9 +35,17 @@
 
   const showPanel = (name) => {
     $$('.panel', menu).forEach(p => p.classList.toggle('is-on', p.dataset.for === name));
-    $$('.menu__list button', menu).forEach(b => b.classList.toggle('is-active', b.dataset.panel === name));
+    $$('.menu__list [data-panel]', menu).forEach(b => b.classList.toggle('is-active', b.dataset.panel === name));
     list.classList.toggle('has-active', name !== 'home');
+    // mobile : le sous-menu s'ouvre en accordéon sous sa rubrique
+    const host = $('.menu__panels', menu);
+    $$('.panel', menu).forEach(p => {
+      const a = $('.menu__list [data-panel="' + p.dataset.for + '"]', menu);
+      if (isMobile() && a && p.dataset.for === name) a.parentElement.appendChild(p);
+      else if (p.parentElement !== host) host.appendChild(p);
+    });
   };
+  const isMobile = () => !matchMedia('(min-width:1101px)').matches;
 
   const openMenu = (panel = 'home') => {
     lastFocus = document.activeElement;
@@ -62,9 +70,14 @@
     openMenu(el.dataset.panel || 'home');
   }));
   $$('[data-menu-close]', menu).forEach(el => el.addEventListener('click', closeMenu));
-  $$('.menu__list button', menu).forEach(b => {
-    b.addEventListener('click', () => showPanel(b.dataset.panel));
-    b.addEventListener('mouseenter', () => { if (matchMedia('(min-width:1101px)').matches) showPanel(b.dataset.panel); });
+  $$('.menu__list [data-panel]', menu).forEach(b => {
+    // bureau : survol/focus = aperçu, clic = navigation ; mobile : 1er toucher = ouvre, 2e = navigue
+    b.addEventListener('click', e => {
+      if (isMobile() && !b.classList.contains('is-active')) { e.preventDefault(); showPanel(b.dataset.panel); }
+      else if (isMobile()) { e.preventDefault(); showPanel('home'); }
+    });
+    b.addEventListener('mouseenter', () => { if (!isMobile()) showPanel(b.dataset.panel); });
+    b.addEventListener('focus', () => { if (!isMobile()) showPanel(b.dataset.panel); });
   });
   document.addEventListener('keydown', e => {
     if (!menu.classList.contains('is-open')) return;

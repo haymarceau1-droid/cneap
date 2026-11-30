@@ -142,5 +142,7 @@
   /* ---------- Paramètre d'URL ?region=… ---------- */
   const qr = new URLSearchParams(location.search).get('region');
   if (qr && slugToCode[qr]) region = slugToCode[qr];
+  const qq = new URLSearchParams(location.search).get('q');
+  if (qq && input) { input.value = qq; input.dispatchEvent(new Event('input')); }
   render({ zoom: region !== 'all' });
 })();
