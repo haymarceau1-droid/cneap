@@ -38,6 +38,7 @@ def shell(slug, title, desc, main, home=False):
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" href="assets/img/logo-cneap.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/css/style.css">{css}
+<link rel="stylesheet" href="assets/css/cookies.css">
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -53,6 +54,7 @@ def shell(slug, title, desc, main, home=False):
 {partial("menu.html").strip()}
 
 <script src="assets/js/main.js" defer></script>
+<script src="assets/js/cookies.js" defer></script>
 </body>
 </html>
 '''
@@ -587,7 +589,7 @@ def page_legal():
       ("Nous signaler un problème", "<p>Si vous ne parvenez pas à accéder à un contenu, <a href=\"contact.html\">contactez-nous</a> : nous vous répondrons dans les meilleurs délais.</p>")])
     legal("cookies", "Cookies", "Comment ce site utilise les cookies.", [
       ("Cookies utilisés", "<p>Cette version de travail n’utilise aucun cookie de mesure d’audience ni de publicité. Seuls des cookies strictement nécessaires pourront être déposés.</p>"),
-      ("Gérer vos choix", "<p>Si des cookies non essentiels sont ajoutés, un bandeau vous permettra de les accepter ou de les refuser, à tout moment.</p>")])
+      ("Gérer vos choix", "<p>Trois familles de « graines » : la terre (indispensable), la météo du site (mesure d’audience) et les prairies (contenus externes). Vous pouvez modifier votre choix à tout moment, ici ou via la pastille en bas à gauche de chaque page.</p><p><button class=\"btn btn--blue\" type=\"button\" data-cookie-settings>Gérer mes cookies</button></p>")])
 
 def page_404():
     main = '''<section class="wrap lost">

@@ -1,0 +1,70 @@
+/* CNEAP — module cookies « semis » */
+.ck{position:fixed;left:var(--gut);bottom:var(--gut);z-index:90;width:min(420px,calc(100vw - 2*var(--gut)));background:#fff;color:var(--encre);border:1.5px solid var(--encre);box-shadow:8px 8px 0 var(--bleu);overflow:hidden;
+  transform:translateY(30px) rotate(-.6deg);opacity:0;visibility:hidden;transition:transform .7s var(--ease),opacity .5s,visibility 0s .7s}
+.ck.is-open{transform:none;opacity:1;visibility:visible;transition:transform .7s var(--ease),opacity .5s}
+.ck__body{padding:24px 24px 8px;display:flex;flex-direction:column;gap:12px}
+.ck__head{display:flex;align-items:center;gap:14px}
+.ck__sprout{flex:none;width:52px;height:52px;border-radius:50%;background:#eef3f9;display:grid;place-items:center}
+.ck__sprout svg{width:34px;height:34px;overflow:visible;stroke:var(--vert);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.ck__sprout .stem{stroke-dasharray:30;stroke-dashoffset:30}
+.ck__sprout .leaf{fill:var(--vert);stroke:none;transform-box:fill-box;transform-origin:0 100%;transform:scale(0)}
+.ck__sprout .leaf--r{transform-origin:100% 100%}
+.ck.is-open .stem{animation:ckStem .9s .5s var(--ease) forwards}
+.ck.is-open .leaf{animation:ckLeaf .6s var(--ease) forwards}
+.ck.is-open .leaf--l{animation-delay:1.1s}.ck.is-open .leaf--r{animation-delay:1.3s}
+@keyframes ckStem{to{stroke-dashoffset:0}}
+@keyframes ckLeaf{to{transform:scale(1)}}
+.ck h2{font:500 21px/1.2 var(--head);letter-spacing:-.03em}
+.ck p{font-size:13.5px;line-height:1.55;color:var(--muted)}
+.ck__actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.ck__btn{padding:12px 18px;border-radius:999px;font:600 13px/1 var(--body);border:1.5px solid var(--bleu);transition:background .25s,color .25s,transform .25s var(--ease)}
+.ck__btn:hover{transform:translateY(-2px)}
+.ck__btn--fill{background:var(--bleu);color:#fff}.ck__btn--fill:hover{background:var(--bleu-profond)}
+.ck__btn--line{background:#fff;color:var(--bleu)}.ck__btn--line:hover{background:var(--bleu);color:#fff}
+.ck__link{align-self:flex-start;margin:6px 0 4px;font:700 11px/1 var(--body);letter-spacing:.1em;text-transform:uppercase;text-decoration:underline;text-underline-offset:4px}
+
+/* Choix détaillés : les « graines » */
+.ck__panel{display:none;flex-direction:column;margin-top:4px;border-top:1px solid var(--ligne)}
+.ck.is-detail .ck__panel{display:flex}
+.ck.is-detail .ck__link{display:none}
+.ck-seed{display:grid;grid-template-columns:auto 1fr auto;gap:4px 14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--ligne)}
+.ck-seed__ico{grid-column:1;grid-row:1/3;width:34px;height:34px;border-radius:50%;background:#eef3f9;display:grid;place-items:center;color:var(--bleu)}
+.ck-seed__ico svg{width:18px;height:18px}
+.ck-seed b{grid-column:2;grid-row:1;align-self:end;font:600 14px/1.2 var(--body)}
+.ck-seed>span:not(.ck-seed__ico){grid-column:2;grid-row:2;align-self:start;font-size:12px;color:var(--muted);line-height:1.4}
+.ck-seed input{position:absolute;opacity:0;pointer-events:none}
+.ck-seed label{grid-column:3;grid-row:1/3;position:relative;display:block;width:46px;height:26px}
+.ck-sw{display:block;position:relative;width:46px;height:26px;border-radius:999px;background:#c9d4e3;cursor:pointer;transition:background .3s}
+.ck-sw::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50% 50% 50% 0;background:#fff;transform:rotate(-45deg);transition:left .35s var(--ease),background .3s}
+.ck-seed input:checked + .ck-sw{background:var(--vert)}
+.ck-seed input:checked + .ck-sw::after{left:23px}
+.ck-seed input:disabled + .ck-sw{opacity:.55;cursor:not-allowed}
+.ck-seed input:focus-visible + .ck-sw{outline:2px solid var(--bleu);outline-offset:3px}
+
+/* Sillons en bas de carte */
+.ck__furrows{display:block;width:100%;height:30px;margin-top:10px;color:var(--vert);opacity:.55}
+.ck__furrows path{fill:none;stroke:currentColor;stroke-width:1.5}
+
+/* Pastille de réouverture */
+.ck-open{position:fixed;left:var(--gut);bottom:20px;z-index:80;width:46px;height:46px;border-radius:50%;background:#fff;color:var(--vert);border:1.5px solid var(--encre);display:grid;place-items:center;
+  opacity:0;visibility:hidden;transform:scale(.6);transition:transform .4s var(--ease),opacity .3s,visibility 0s .4s}
+.ck-open.is-on{opacity:1;visibility:visible;transform:none;transition:transform .4s var(--ease),opacity .3s}
+.ck-open:hover{transform:scale(1.08) rotate(-8deg);background:var(--bleu);color:#fff;border-color:var(--bleu)}
+.ck-open svg{width:24px;height:24px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+
+/* Merci : une pousse qui grandit */
+.ck-thanks{position:fixed;left:var(--gut);bottom:var(--gut);z-index:91;display:flex;align-items:center;gap:12px;padding:12px 20px 12px 14px;background:var(--bleu);color:#fff;border-radius:999px;font:600 14px/1 var(--body);
+  transform:translateY(20px);opacity:0;visibility:hidden;transition:transform .5s var(--ease),opacity .4s,visibility 0s .5s}
+.ck-thanks.is-on{transform:none;opacity:1;visibility:visible;transition:transform .5s var(--ease),opacity .4s}
+.ck-thanks svg{width:26px;height:26px;stroke:#9bd67f;stroke-width:2;fill:none;stroke-linecap:round}
+
+@media (max-width:520px){
+  .ck{left:12px;right:12px;bottom:12px;width:auto;box-shadow:5px 5px 0 var(--bleu)}
+  .ck-open{left:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  .ck,.ck-open,.ck-thanks{transition:none}
+  .ck .stem{stroke-dashoffset:0;animation:none!important}
+  .ck .leaf{transform:none;animation:none!important}
+}
+[hidden]{display:none!important}
